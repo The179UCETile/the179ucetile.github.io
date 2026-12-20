@@ -16,12 +16,12 @@ div.subtext p {
 }
 @font-face {
 	font-family: unifont18;
-	src: url(https://the179ucetile.github.io/h/fonts/unifont-18.0.01.otf);
+	src: url(https://the179ucetile.github.io/h/fonts/unifont.otf);
 	unicode-range: U+0-FFFF;
 }
 @font-face {
 	font-family: unifont18;
-	src: url(https://the179ucetile.github.io/h/fonts/unifont_upper-18.0.01.otf);
+	src: url(https://the179ucetile.github.io/h/fonts/unifont_upper.otf);
 	unicode-range: U+10000-10FFFF;
 }
 textarea {

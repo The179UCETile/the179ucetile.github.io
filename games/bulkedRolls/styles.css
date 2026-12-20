@@ -8,12 +8,12 @@
 }
 @font-face {
 	font-family: unifont;
-	src: url(https://the179ucetile.github.io/h/fonts/unifont-18.0.01.otf);
+	src: url(https://the179ucetile.github.io/h/fonts/unifont.otf);
 	unicode-range: U+0-FFFF;
 }
 @font-face {
 	font-family: unifont;
-	src: url(https://the179ucetile.github.io/h/fonts/unifont_upper-18.0.01.otf);
+	src: url(https://the179ucetile.github.io/h/fonts/unifont_upper.otf);
 	unicode-range: U+10000-1D400, U+1D6A6, U+1D800-10FFFF; /* exclude mathematical alphanumeric symbols */
 }
 :root {
